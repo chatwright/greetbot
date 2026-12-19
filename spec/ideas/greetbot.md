@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Specified
 ---
 
@@ -82,4 +82,7 @@ of the handshake and call/result exchange.
 - When further platform adapters land, is one registry entry with several
   `bots[]` still right, or should per-platform demos be separately visible?
 
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*
+
+---
+*This document follows the https://specscore.org/idea-specification*
