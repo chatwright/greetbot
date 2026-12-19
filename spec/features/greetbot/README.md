@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implemented
 ---
 
 # Feature: GreetBot demo bot
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=explore) | [Edit](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=edit) | [Ask question](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=ask) | [Request change](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=explore) | [Edit](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=edit) | [Ask question](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=ask) | [Request change](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot?op=request-change) |
 **Status:** Implemented
 **Source Ideas:** greetbot
 
@@ -21,6 +21,7 @@ manifest, and a manual harness proving the protocol without the runtime.
 | Child | Description |
 |---|---|
 | [whatsapp-language-onboarding](whatsapp-language-onboarding/README.md) | The WhatsApp adapter's numbered-reply degradation of language onboarding: no buttons, no edits, still the same shared conversation logic. |
+| [telegram-language-onboarding](telegram-language-onboarding/README.md) | TODO: Add description. |
 
 ## Problem
 
@@ -59,3 +60,6 @@ And all subsequent traffic uses that port only
   are re-proven on every push, not only manually?
 - Which iframe `sandbox`/CSP attributes should this page recommend to hosts
   once the standard fixes them (research item I-68)?
+
+---
+*This document follows the https://specscore.org/feature-specification*

@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implemented
 ---
 
 # Feature: Telegram language onboarding
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=explore) | [Edit](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=edit) | [Ask question](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=ask) | [Request change](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=explore) | [Edit](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=edit) | [Ask question](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=ask) | [Request change](https://specscore.studio/app/github.com/chatwright/greetbot/spec/features/greetbot/telegram-language-onboarding?op=request-change) |
 **Status:** Implemented
 **Source Ideas:** greetbot
 
@@ -95,3 +95,6 @@ And the text becomes the Spanish greeting
   digit or label) re-send the keyboard — matching the
   [WhatsApp adapter's equivalent open question](../whatsapp-language-onboarding/README.md)
   — instead of silently falling back to the current-language greeting?
+
+---
+*This document follows the https://specscore.org/feature-specification*
